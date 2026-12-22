@@ -1,0 +1,15 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+cache/
+cache_extra/
+cl_cache/
+highlightly_data/
+predictions/
+evaluations/
+fixtures_local.csv
+api_results.csv
+api_state.json
+football_history.csv
+*.xlsx
