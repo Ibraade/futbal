@@ -13,3 +13,5 @@ api_results.csv
 api_state.json
 football_history.csv
 *.xlsx
+.ipynb_checkpoints/
+*.csv
